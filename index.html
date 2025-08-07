@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="m-0 p-0 flex items-center justify-center">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body {
+font-family: "Poppins", sans-serif;
+}
+</style>
+<!-- npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch -->
+
+
+<div class="conta w-[380px] my-[10px] h-[250px] border border-gray-300 rounded-2xl shadow-2xl bg-gradient-to-br from-[#e0eafc] to-[#cfdef3] p-6">
+  <h1 class="text-center text-[22px] font-semibold text-gray-800 tracking-wide mb-3">⏳ Pomodoro Timer</h1>
+  <h1 class="timertext text-center text-[48px] font-mono text-purple-700 drop-shadow-md mb-6">24 : 59</h1>
+  <div class="flex justify-evenly items-center space-x-2">
+    <button class="start px-5 py-2 bg-gradient-to-r from-green-400 to-green-600 text-white font-semibold rounded-full hover:scale-105 hover:from-green-500 hover:to-green-700 transition-all duration-300 shadow-md cursor-pointer">Start</button>
+    <button class="extratimeBtn px-5 py-2 bg-gradient-to-r from-blue-400 to-blue-600 text-white font-semibold rounded-full hover:scale-105 hover:from-blue-500 hover:to-blue-700 transition-all duration-300 shadow-md cursor-pointer">+ 5 Min</button>
+    <button class="resetBtn px-5 py-2 bg-gradient-to-r from-red-400 to-red-600 text-white font-semibold rounded-full hover:scale-105 hover:from-red-500 hover:to-red-700 transition-all duration-300 shadow-md cursor-pointer">Reset</button>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+</body>
+</html>
